@@ -12,12 +12,12 @@ export const metadata: Metadata = {
   description:
     "다낭 DLG 한인 사쿠라 코스 가격, 영업시간, 위치, 픽업 및 예약 정보를 확인하세요.",
 
-    verification: {
-  other: {
-    "naver-site-verification":
-      "2a08f91622fe47f870f09f8b3a5f57047fe75b9b",
+  verification: {
+    other: {
+      "naver-site-verification":
+        "2a08f91622fe47f870f09f8b3a5f57047fe75b9b",
+    },
   },
-},
 
   keywords: [
     "다낭 DLG 사쿠라",
@@ -31,8 +31,19 @@ export const metadata: Metadata = {
     "다낭 마사지 예약",
   ],
 
+  icons: {
+    icon: "https://danangdlgsakura.com/favicon.png",
+    shortcut: "https://danangdlgsakura.com/favicon.png",
+  },
+
   alternates: {
     canonical: "/",
+    languages: {
+      ko: "/",
+      "zh-CN": "/zh",
+      ja: "/ja",
+      "x-default": "/",
+    },
   },
 
   openGraph: {
@@ -42,6 +53,7 @@ export const metadata: Metadata = {
     url: "https://danangdlgsakura.com",
     siteName: "다낭 DLG 한인 사쿠라",
     locale: "ko_KR",
+    alternateLocale: ["zh_CN", "ja_JP"],
     type: "website",
   },
 
